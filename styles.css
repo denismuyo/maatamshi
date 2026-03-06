@@ -1,0 +1,421 @@
+*{
+    background-color: rgb(255, 255, 255);
+    font-family: poppins;
+    text-decoration: none;
+}
+.nav{
+height: 100vh;
+    display: flex;
+    margin-top: 20%;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+
+.nav a{
+    background-color: #BB0200;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    transition:.2s ease-in-out;
+}
+.nav a:hover{
+    background-color: #A05905;
+}
+
+
+/*ONBOARDING PAGE*/
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.form-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.signup-btn {
+    background: #007bff;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.signup-btn:hover {
+    background: #0056b3;
+}
+
+p {
+    font-size: 14px;
+    color: #666;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+}
+
+.google-btn {
+    background-color: #db4437;
+}
+
+.apple-btn {
+    background-color: #333333;
+}
+
+.facebook-btn {
+    background-color: #4267B2;
+}
+
+.social-buttons button:hover {
+    opacity: 0.9;
+}
+
+.signin-link {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.signin-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.signin-link a:hover {
+    text-decoration: underline;
+}
+
+/*CHOOSE LANGUAGE PAGE*/
+/* styles.css */
+
+.Choose {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.language-container {
+    text-align: center;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.language-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.language-btn, .more-btn {
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #007bff;
+}
+
+.language-btn:hover, .more-btn:hover {
+    background-color: #0056b3;
+}
+
+.more-btn {
+    background-color: #28a745;
+}
+
+.more-btn:hover {
+    background-color: #218838;
+}
+
+/* styles.css */
+
+/* Curriculum Page Styles */
+.curriculum-container {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #010001; /* Primary color for text */
+}
+
+.curriculum-title {
+    font-size: 28px;
+    color: #010001; /* Primary color */
+    margin-bottom: 10px;
+}
+
+.curriculum-description {
+    font-size: 16px;
+    color: #666; /* Neutral color for description text */
+    margin-bottom: 20px;
+}
+
+.curriculum-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+.curriculum-card {
+    background-color: #A05901; /* Secondary color for module cards */
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.curriculum-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    background-color: transparent;
+    color: white;
+}
+
+.curriculum-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    background-color: transparent;
+    color: white;
+}
+
+.curriculum-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.curriculum-card:hover {
+    background-color: #9E0003; /* Slightly darker secondary color on hover */
+}
+
+
+
+/* Lesson Page Styles */
+.lesson-container {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #010001; /* Primary theme color */
+}
+
+.lesson-title {
+    font-size: 28px;
+    color: #010001; /* Primary theme color */
+    margin-bottom: 10px;
+}
+
+.lesson-description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.greetings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+    width: 100%;
+    max-width: 500px;
+}
+
+.greeting-item {
+    background-color: #A05901; /* Secondary theme color */
+    color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.greeting-item p{
+padding: 20px;}
+
+.greeting-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.lesson-navigation {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.lesson-button {
+    background-color: #C40004; /* Secondary theme color */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.lesson-button:hover {
+    background-color: #9E0003; /* Darker secondary color */
+}
+
+.previous-button {
+    background-color: #666; /* Neutral color for "Previous" button */
+}
+
+.previous-button:hover {
+    background-color: #444; /* Darker neutral on hover */
+}
+
+
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+}
+
+.lesson-container {
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2.lesson-title {
+    color: #010001;
+}
+
+.lesson-description {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.points-section {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+.lesson-navigation button {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #C40004;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.lesson-navigation button:hover {
+    background-color: #010001;
+}
+
+.finish-button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    background-color: #C40004;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.finish-button:hover {
+    background-color: #010001;
+}

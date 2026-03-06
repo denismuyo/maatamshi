@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>End of Lesson</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="lesson-container">
+        <h2 class="lesson-title">End of Lesson</h2>
+        <p class="lesson-description">
+            Congratulations! You've completed the lesson. Here's your score.
+        </p>
+        
+        <!-- Points Display -->
+        <div class="points-section">
+            <p><strong>Your Points:</strong> <span id="points">0</span></p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="lesson-navigation">
+            <button class="lesson-button review-button" onclick="reviewLesson()">Review Lesson</button>
+            <button class="lesson-button next-button" onclick="nextLesson()">Next Lesson</button>
+        </div>
+
+        <!-- Finish Lesson Button -->
+        <button class="finish-button" onclick="finishLesson()">Finish Lesson</button>
+        <a href="index.html" style="background-color: brown;padding: 10px;border-radius: 5px;color: white; text-decoration: none;">Home</a>
+
+    </div>
+
+    <script>
+        let points = 0; // You can adjust points based on user interaction or quiz performance
+
+        function finishLesson() {
+            // Points calculation (for now just set a fixed value, or add logic to calculate it)
+            points = 100; // You can adjust this logic to calculate points based on the user's actions or quiz result
+            document.getElementById("points").innerText = points;
+        }
+
+        function reviewLesson() {
+            // Redirect to review page or show a review section
+            window.location.href = "lesson1.html"; // Adjust the URL for your review page
+        }
+
+        function nextLesson() {
+            // Redirect to the next lesson page
+            window.location.href = "curiculum.html"; // Adjust the URL for your next lesson page
+        }
+    </script>
+</body>
+</html>

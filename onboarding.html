@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onboarding</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="onboarding">
+        <div class="signup-container">
+            <div class="form-box">
+                <h2>Sign Up</h2>
+                <form action="#" method="post">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Create a password" required>
+                    </div>
+                    <button type="submit" class="signup-btn" onclick="window.location.href='choose.html'">Sign Up</button>
+                </form>
+                <p>Or sign up with:</p>
+                <div class="social-buttons">
+                    <button class="google-btn">Google</button>
+                    <button class="apple-btn">Apple</button>
+                    <button class="facebook-btn">Facebook</button>
+                </div>
+                <p class="signin-link">Already have an account? <a href="#">Sign In</a></p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

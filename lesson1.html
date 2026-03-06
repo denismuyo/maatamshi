@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 1: Greetings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="lesson-container">
+        <h2 class="lesson-title">Lesson 1: Greetings</h2>
+        <p class="lesson-description">
+            Learn how to say basic greetings like hello, goodbye, and more in Maasai language.
+        </p>
+
+        <div class="greetings-list">
+            <div class="greeting-item" onclick="playAudio('audio/jambo.mp3')">
+                <p><strong>Hello:</strong> <span>Supa</span></p>
+            </div>
+            <div class="greeting-item" onclick="playAudio('audio/kwaheri.mp3')">
+                <p><strong>Goodbye:</strong> <span>Olesere</span></p>
+            </div>
+            <div class="greeting-item" onclick="playAudio('audio/habari_asubuhi.mp3')">
+                <p><strong>Good Morning:</strong> <span>Kejaa Enkakenyaa</span></p>
+            </div>
+            <div class="greeting-item" onclick="playAudio('audio/lala_salama.mp3')">
+                <p><strong>Good Night:</strong> <span>Enkewarie Sidai</span></p>
+            </div>
+            <div class="greeting-item" onclick="playAudio('audio/habari_yako.mp3')">
+                <p><strong>How are you?:</strong> <span>Iraa Supat</span></p>
+            </div>
+            <div class="greeting-item" onclick="playAudio('audio/niko_sawa.mp3')">
+                <p><strong>I am fine:</strong> <span>Eee kara supat</span></p>
+            </div>
+        </div>
+
+        <div class="lesson-navigation">
+            <button class="lesson-button previous-button">Previous</button>
+            <button class="lesson-button next-button"onclick="window.location.href='endlesson.html'">Next</button>
+        </div>
+    </div>
+
+    <!-- Audio element (invisible, used for playing sound) -->
+    <audio id="audio-player" style="display:none;">
+        <source id="audio-source" type="audio/mp3">
+    </audio>
+
+    <script>
+        function playAudio(audioFile) {
+            var audioPlayer = document.getElementById('audio-player');
+            var audioSource = document.getElementById('audio-source');
+            audioSource.src = audioFile;
+            audioPlayer.load();  // Load the new audio file
+            audioPlayer.play();  // Play the audio
+        }
+    </script>
+</body>
+</html>
